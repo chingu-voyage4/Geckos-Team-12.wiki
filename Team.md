@@ -1,4 +1,4 @@
 # Team Geckos 12 
-## Team members:
+### Team members:
 
 * Yassine aka JazyLabs
