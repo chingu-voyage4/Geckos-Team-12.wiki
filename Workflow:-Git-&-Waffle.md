@@ -44,7 +44,7 @@ For example, if you’re working on the header of the page, which is associated 
 
 * When you make your first commit to the (remote) branch of your issue, Waffle will move your card to “In Progress”.
 
-* When you create a pull request, the description/name needs to contain your issue number.
+* When you create a pull request, the description/name needs to contain a keyword (e.g. Closes, Closed) + your issue number.
 E.g. Closes #6
 
 * When the pull request is merged, waffle will move your card to “Done”.
